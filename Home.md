@@ -38,5 +38,7 @@ Other links referred
 https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#advanced-setup
 https://ubuntuforums.org/showthread.php?t=2377056
 
+### Retraining the network with DIGITS
+Image folder specification: Check this [link](https://github.com/NVIDIA/DIGITS/blob/master/docs/ImageFolderFormat.md)
 
 
