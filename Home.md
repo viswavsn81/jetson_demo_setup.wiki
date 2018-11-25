@@ -1,6 +1,7 @@
 # Jetson Demo 
 Creating this wiki to document the steps I took to create a Deep learning image recognition demo. 
 Refer to the 2 days to a demo from the Nvidia website.
+_Note: This page is not written as a tutorial. It serves only to document the key issues / steps during the workflow_
 
 ## System setup
 https://github.com/dusty-nv/jetson-inference#system-setup
