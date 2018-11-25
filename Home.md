@@ -22,4 +22,21 @@ Follow the steps in this [guide](https://docs.nvidia.com/ngc/ngc-titan-setup-gui
 
 01:00.0 3D controller: NVIDIA Corporation GM107GLM [Quadro M1200 Mobile] (rev a2)
 
+### Issue with CUDA driver installation
+
+Issue with sudo apt-get update
+E: Failed to fetch http://us.archive.ubuntu.com/ubuntu/dists/xenial/main/binary-arm64/Packages  404  Not Found [IP: 91.189.91.23 80]
+
+Solved the above problem by changing: 
+deb http://archive.ubuntu.com/ubuntu xenial universe
+into
+deb [arch=amd64,i386] http://archive.ubuntu.com/ubuntu xenial universe
+
+Refer to this [link](https://devtalk.nvidia.com/default/topic/1004601/jetson-tx2/after-installing-jetpack3-0-host-computer-is-not-able-to-apt-get-update/)
+
+Other links referred
+https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#advanced-setup
+https://ubuntuforums.org/showthread.php?t=2377056
+
+
 
